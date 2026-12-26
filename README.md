@@ -3,18 +3,18 @@
 
 ## 📌 Problem
 
-Students events ki wajah se lectures miss karte hain aur baad mein attendance claim karte hain, jo misuse ho sakta hai.
+Students miss lectures due to events and later claim attendance for those classes, which can lead to misuse.
 
 ## 💡 Solution
 
-AuthenTrack ek AI-based system hai jo face verification ke through genuine students ko hi attendance deta hai.
+AuthenTrack is an AI-based system that marks attendance only for genuine students through facial verification.
 
 ## ⚙️ How It Works
 
-1. Student event registration ke time passport size photo upload karta hai
-2. Event ke baad attendance form fill karta hai
-3. System live photo capture karta hai
-4. DeepFace model dono images compare karta hai
+1. The student uploads a passport-size photograph during event registration.
+2. After the event, the student fills out the attendance form.
+3. The system captures a live photograph.
+4. The DeepFace model compares both images to verify the student's identity.
 5. If similarity score ≥ 70% → Verified
 6. If similarity score < 70% → Unverified
 
