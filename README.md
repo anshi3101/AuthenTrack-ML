@@ -23,7 +23,7 @@ AuthenTrack ek AI-based system hai jo face verification ke through genuine stude
 * Python
 * OpenCV
 * DeepFace
-* Flask (if used)
+* Flask
 
 ## 🚀 How to Run
 
